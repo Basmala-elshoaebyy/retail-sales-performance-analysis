@@ -34,17 +34,17 @@
 
 ####Key Insights
 
--High revenue products were not always profitable.
--Certain expensive technology items generated both top revenue and significant losses.
--The West region outperformed all others in both sales and profit.
--Discounts showed a negative relationship with profitability.
--Regional profitability did not always align with sales volume.
+#High revenue products were not always profitable.
+#Certain expensive technology items generated both top revenue and significant losses.
+#The West region outperformed all others in both sales and profit.
+#Discounts showed a negative relationship with profitability.
+#Regional profitability did not always align with sales volume.
 
 ###MyRecommendations
 
--Review discount strategies for high-value technology products.
--Investigate unprofitable premium items with repeated losses.
--Focus marketing investment on West region.
--Increase campaigns before Autumn peak periods.
--Reassess underperforming products with negative margins.
+#Review discount strategies for high-value technology products.
+#Investigate unprofitable premium items with repeated losses.
+#Focus marketing investment on West region.
+#Increase campaigns before Autumn peak periods.
+#Reassess underperforming products with negative margins.
 
